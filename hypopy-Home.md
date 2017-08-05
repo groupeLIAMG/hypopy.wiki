@@ -1,4 +1,1 @@
-# The joint hypocenter-velocity formulation
-
-Note: most of the following is coming from the thesis of Lisa Block (1991)
-
+Theory can be found [here](https://github.com/groupeLIAMG/hypopy/blob/master/theory.ipynb)
